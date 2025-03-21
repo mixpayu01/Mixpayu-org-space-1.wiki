@@ -1,1 +1,0 @@
-Articles on artificial intelligence 2
